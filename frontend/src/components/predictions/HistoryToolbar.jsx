@@ -1,0 +1,7 @@
+import { Search } from 'lucide-react'
+
+function HistoryToolbar({ search, market, dateRange, onSearch, onMarket, onDateRange }) {
+  return <div className="ui-card flex flex-col gap-3 rounded-2xl border p-4 lg:flex-row"><div className="relative min-w-0 flex-1"><Search size={16} className="absolute left-3 top-1/2 -translate-y-1/2 text-cyan-300" /><input value={search} onChange={(event) => onSearch(event.target.value)} placeholder="Search by ticker..." aria-label="Search prediction history" className="w-full rounded-xl border border-slate-700 bg-slate-950/50 py-2.5 pl-9 pr-3 text-sm text-slate-100 placeholder:text-slate-500 outline-none focus:border-cyan-300/50" /></div><select value={market} onChange={(event) => onMarket(event.target.value)} aria-label="Filter prediction market" className="rounded-xl border border-slate-700 bg-slate-950/50 px-3 py-2.5 text-sm text-slate-100 outline-none"><option value="ALL">All markets</option><option value="INDIA">India</option><option value="US">US</option></select><select value={dateRange} onChange={(event) => onDateRange(event.target.value)} aria-label="Filter prediction date range" className="rounded-xl border border-slate-700 bg-slate-950/50 px-3 py-2.5 text-sm text-slate-100 outline-none"><option value="ALL">All dates</option><option value="7">Last 7 days</option><option value="30">Last 30 days</option><option value="90">Last 90 days</option></select></div>
+}
+
+export default HistoryToolbar

@@ -1,0 +1,52 @@
+{
+  "feature_dataset": "artifacts\\features\\AAPL_features.csv",
+  "rows": {
+    "total": 671,
+    "train": 402,
+    "validation": 134,
+    "test": 135
+  },
+  "test": {
+    "xgboost": {
+      "mae": 0.014391187907459219,
+      "rmse": 0.01858486096392031,
+      "price_mape_percent": 1.4313147502604757,
+      "directional_accuracy_percent": 46.666666666666664
+    },
+    "zero_return_baseline": {
+      "mae": 0.012346325109486977,
+      "rmse": 0.017000190739896115,
+      "price_mape_percent": 1.2330262465376125,
+      "directional_accuracy_percent": 0.0
+    }
+  },
+  "walk_forward_validation": [
+    {
+      "mae": 0.007805073851661903,
+      "rmse": 0.010503922620810693,
+      "price_mape_percent": 0.779604621089595,
+      "directional_accuracy_percent": 68.18181818181817,
+      "train_end": "2025-10-17T00:00:00",
+      "validation_start": "2025-10-20T00:00:00",
+      "validation_end": "2025-12-19T00:00:00"
+    },
+    {
+      "mae": 0.01205101697210349,
+      "rmse": 0.017759318794237783,
+      "price_mape_percent": 1.2037939478698423,
+      "directional_accuracy_percent": 50.0,
+      "train_end": "2025-12-19T00:00:00",
+      "validation_start": "2025-12-22T00:00:00",
+      "validation_end": "2026-02-25T00:00:00"
+    },
+    {
+      "mae": 0.011803404034681475,
+      "rmse": 0.014862009499312778,
+      "price_mape_percent": 1.1803637053410754,
+      "directional_accuracy_percent": 47.72727272727273,
+      "train_end": "2026-02-25T00:00:00",
+      "validation_start": "2026-02-26T00:00:00",
+      "validation_end": "2026-04-29T00:00:00"
+    }
+  ]
+}

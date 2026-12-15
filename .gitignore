@@ -1,0 +1,64 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# JavaScript dependencies and build output
+node_modules/
+dist/
+build/
+.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+
+# Local databases and runtime files
+*.db
+*.sqlite
+*.sqlite3
+*.local
+*.tmp
+*.temp
+
+# Logs and operating-system files
+*.log
+.DS_Store
+Thumbs.db
+
+# Generated machine-learning artifacts
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.onnx
+*.pt
+*.pth
+*.ckpt
+/models/
+!backend/app/models/
+!backend/app/models/*.py
+checkpoints/
+
+# Generated project artifacts
+artifacts/*
+!artifacts/.gitkeep
+ml/artifacts/eda/
+ml/artifacts/features/
+
+# Unpromoted ML candidate model
+ml/artifacts/evaluation/training/candidate_xgboost_return_model.json

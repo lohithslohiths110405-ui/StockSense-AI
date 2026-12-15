@@ -1,0 +1,215 @@
+{
+  "evaluation_date": "2026-12-05",
+  "feature_dataset": "artifacts\\features\\AAPL_features.csv",
+  "ticker": "AAPL",
+  "market": "US",
+  "rows": {
+    "total": 670,
+    "train": 402,
+    "validation": 134,
+    "test": 134
+  },
+  "test": {
+    "xgboost": {
+      "closing_price": {
+        "mae": 4.517357098884646,
+        "rmse": 5.804146942417264,
+        "r2": 0.9073121951149066,
+        "observations": 134,
+        "excluded_observations": 0,
+        "mape_percent": 1.4269959597067958,
+        "mape_excluded_observations": 0,
+        "mape_evaluated_observations": 134,
+        "unit": "USD"
+      },
+      "daily_return": {
+        "mae": 0.014348792745080788,
+        "rmse": 0.018565379483655123,
+        "r2": -0.2007411076930996,
+        "observations": 134,
+        "excluded_observations": 0,
+        "mape_percent": 203.94346447495806,
+        "mape_excluded_observations": 0,
+        "mape_evaluated_observations": 134,
+        "unit": "decimal return"
+      },
+      "observations": 134,
+      "directional_accuracy_percent": 47.01492537313433
+    },
+    "zero_return_baseline": {
+      "closing_price": {
+        "mae": 3.9287316621239508,
+        "rmse": 5.387441206466529,
+        "r2": 0.9201433869346345,
+        "observations": 134,
+        "excluded_observations": 0,
+        "mape_percent": 1.239316374548896,
+        "mape_excluded_observations": 0,
+        "mape_evaluated_observations": 134,
+        "unit": "USD"
+      },
+      "daily_return": {
+        "mae": 0.012409232220890626,
+        "rmse": 0.01706015135204199,
+        "r2": -0.01392884182627352,
+        "observations": 134,
+        "excluded_observations": 0,
+        "mape_percent": 100.0,
+        "mape_excluded_observations": 0,
+        "mape_evaluated_observations": 134,
+        "unit": "decimal return"
+      },
+      "observations": 134,
+      "directional_accuracy_percent": 0.0
+    },
+    "comparison": {
+      "closing_price": {
+        "overall_status_by_error_metrics": "regressed",
+        "metrics": {
+          "mae": {
+            "model": 4.517357098884646,
+            "baseline": 3.9287316621239508,
+            "delta_model_minus_baseline": 0.5886254367606951,
+            "status": "regressed"
+          },
+          "rmse": {
+            "model": 5.804146942417264,
+            "baseline": 5.387441206466529,
+            "delta_model_minus_baseline": 0.41670573595073446,
+            "status": "regressed"
+          },
+          "r2": {
+            "model": 0.9073121951149066,
+            "baseline": 0.9201433869346345,
+            "delta_model_minus_baseline": -0.012831191819727916,
+            "status": "regressed"
+          },
+          "mape_percent": {
+            "model": 1.4269959597067958,
+            "baseline": 1.239316374548896,
+            "delta_model_minus_baseline": 0.18767958515789984,
+            "status": "regressed"
+          }
+        }
+      },
+      "daily_return": {
+        "overall_status_by_error_metrics": "regressed",
+        "metrics": {
+          "mae": {
+            "model": 0.014348792745080788,
+            "baseline": 0.012409232220890626,
+            "delta_model_minus_baseline": 0.0019395605241901617,
+            "status": "regressed"
+          },
+          "rmse": {
+            "model": 0.018565379483655123,
+            "baseline": 0.01706015135204199,
+            "delta_model_minus_baseline": 0.0015052281316131344,
+            "status": "regressed"
+          },
+          "r2": {
+            "model": -0.2007411076930996,
+            "baseline": -0.01392884182627352,
+            "delta_model_minus_baseline": -0.1868122658668261,
+            "status": "regressed"
+          },
+          "mape_percent": {
+            "model": 203.94346447495806,
+            "baseline": 100.0,
+            "delta_model_minus_baseline": 103.94346447495806,
+            "status": "regressed"
+          }
+        }
+      }
+    }
+  },
+  "walk_forward_validation": [
+    {
+      "closing_price": {
+        "mae": 2.077221405668692,
+        "rmse": 2.7656857516886157,
+        "r2": 0.7854878375797969,
+        "observations": 44,
+        "excluded_observations": 0,
+        "mape_percent": 0.764788941590362,
+        "mape_excluded_observations": 0,
+        "mape_evaluated_observations": 44,
+        "unit": "USD"
+      },
+      "daily_return": {
+        "mae": 0.007654377219708752,
+        "rmse": 0.010248926959391011,
+        "r2": -0.2089447179509949,
+        "observations": 44,
+        "excluded_observations": 0,
+        "mape_percent": 243.0029791856496,
+        "mape_excluded_observations": 0,
+        "mape_evaluated_observations": 44,
+        "unit": "decimal return"
+      },
+      "observations": 44,
+      "directional_accuracy_percent": 72.72727272727273,
+      "train_end": "2025-10-17T00:00:00",
+      "validation_start": "2025-10-20T00:00:00",
+      "validation_end": "2025-12-19T00:00:00"
+    },
+    {
+      "closing_price": {
+        "mae": 3.135828950285026,
+        "rmse": 4.610151318850167,
+        "r2": 0.7141505725621509,
+        "observations": 44,
+        "excluded_observations": 0,
+        "mape_percent": 1.1905757188117005,
+        "mape_excluded_observations": 0,
+        "mape_evaluated_observations": 44,
+        "unit": "USD"
+      },
+      "daily_return": {
+        "mae": 0.011918268754932878,
+        "rmse": 0.01756068707761918,
+        "r2": -0.24085695524074047,
+        "observations": 44,
+        "excluded_observations": 0,
+        "mape_percent": 153.94138056994908,
+        "mape_excluded_observations": 0,
+        "mape_evaluated_observations": 44,
+        "unit": "decimal return"
+      },
+      "observations": 44,
+      "directional_accuracy_percent": 45.45454545454545,
+      "train_end": "2025-12-19T00:00:00",
+      "validation_start": "2025-12-22T00:00:00",
+      "validation_end": "2026-02-25T00:00:00"
+    },
+    {
+      "closing_price": {
+        "mae": 3.052005395768437,
+        "rmse": 3.8380578727644368,
+        "r2": 0.7462079146154088,
+        "observations": 44,
+        "excluded_observations": 0,
+        "mape_percent": 1.172368285546655,
+        "mape_excluded_observations": 0,
+        "mape_evaluated_observations": 44,
+        "unit": "USD"
+      },
+      "daily_return": {
+        "mae": 0.011730405346512885,
+        "rmse": 0.014775879744709747,
+        "r2": -0.10278351600303082,
+        "observations": 44,
+        "excluded_observations": 0,
+        "mape_percent": 658.632002657977,
+        "mape_excluded_observations": 0,
+        "mape_evaluated_observations": 44,
+        "unit": "decimal return"
+      },
+      "observations": 44,
+      "directional_accuracy_percent": 52.27272727272727,
+      "train_end": "2026-02-25T00:00:00",
+      "validation_start": "2026-02-26T00:00:00",
+      "validation_end": "2026-04-29T00:00:00"
+    }
+  ]
+}
